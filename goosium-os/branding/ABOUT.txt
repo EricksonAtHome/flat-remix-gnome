@@ -1,0 +1,11 @@
+Goosium OS branding
+===================
+
+Mark:     goose-mark.svg
+Wallpaper: goosium-wallpaper.svg
+
+Visual language follows Flat Remix GNOME:
+  accent blue #367bf0
+  teal accent #2dd4bf
+  geometric full-bleed wallpaper
+  flat panels, high contrast

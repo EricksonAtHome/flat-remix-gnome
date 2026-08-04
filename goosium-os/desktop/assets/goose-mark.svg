@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Goosium">
+  <defs>
+    <linearGradient id="g" x1="18" y1="10" x2="110" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#367bf0"/>
+      <stop offset="55%" stop-color="#2b6fe0"/>
+      <stop offset="100%" stop-color="#1f5bbf"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="70" y1="48" x2="112" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#g)"/>
+  <path d="M78 28c-18 2-34 16-36 36-1 12 4 22 14 28 3 2 4 4 3 8l-2 8c8-2 14-4 20-10 12-10 18-26 16-42-1-8 2-14 8-18-10 0-18 0-23-10z" fill="#fff"/>
+  <path d="M84 52c12 6 22 16 26 28-16-4-26-14-30-26z" fill="url(#wing)"/>
+  <circle cx="70" cy="50" r="4.5" fill="#0f172a"/>
+  <path d="M52 58c-8 2-14 4-20 2 8 6 16 8 24 6-2-2-3-5-4-8z" fill="#fbbf24"/>
+</svg>
