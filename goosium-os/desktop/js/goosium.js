@@ -167,6 +167,7 @@ Shell: GNOME + Flat Remix
         <input value="https://goosium.os/welcome" readonly />
       </div>
       <div class="browser-hero">
+        <img src="assets/logo-icon.png" alt="Goosium" width="72" height="72" style="border-radius:16px;margin-bottom:0.75rem" />
         <h2>Goosium</h2>
         <p>A Linux OS experience with Flat Remix GNOME — flat color, sharp contrast, material-inspired shell.</p>
       </div>`;

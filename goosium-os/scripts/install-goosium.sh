@@ -27,6 +27,11 @@ cp -a "$THEME_SRC"/Flat-Remix* "$USER_HOME/.themes/"
 if [[ -d "$BRAND_SRC" ]]; then
   echo "==> Installing Goosium branding"
   cp -a "$BRAND_SRC/." "$USER_HOME/.local/share/backgrounds/goosium/" 2>/dev/null || true
+  if [[ -f "$BRAND_SRC/logo-icon.png" ]]; then
+    mkdir -p "$USER_HOME/.local/share/icons/hicolor/256x256/apps"
+    cp "$BRAND_SRC/logo-icon.png" \
+      "$USER_HOME/.local/share/icons/hicolor/256x256/apps/goosium.png"
+  fi
   if [[ -f "$(dirname "$BRAND_SRC")/desktop/assets/goose-mark.svg" ]]; then
     cp "$(dirname "$BRAND_SRC")/desktop/assets/goose-mark.svg" \
       "$USER_HOME/.local/share/icons/hicolor/scalable/apps/goosium.svg"

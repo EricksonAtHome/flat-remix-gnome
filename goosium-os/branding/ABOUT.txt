@@ -1,11 +1,17 @@
 Goosium OS branding
 ===================
 
-Mark:     goose-mark.svg
-Wallpaper: goosium-wallpaper.svg
+logo-mark.png      Abstract goose mark (blue on black)
+logo-wordmark.png  "Goosium" heavy serif wordmark (navy on black)
+logo-icon.png      App icon — G + goose negative space
+goose-mark.svg     Vector app-icon fallback
+goosium-wallpaper.svg
 
-Visual language follows Flat Remix GNOME:
-  accent blue #367bf0
-  teal accent #2dd4bf
-  geometric full-bleed wallpaper
-  flat panels, high contrast
+Brand colors:
+  accent cobalt  #1D63ED
+  brand blue     #2B78E4
+  azure          #3B82F6
+  navy           #0B1F4A
+  black          #000000
+
+Visual language pairs Flat Remix GNOME shell UI with Goosium identity.

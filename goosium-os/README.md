@@ -6,7 +6,7 @@ This repository ships:
 
 1. **Interactive desktop** — boot → login → Flat Remix GNOME UI you can click through in a browser  
 2. **Install scripts** — apply Flat Remix + Goosium branding on a real Ubuntu/GNOME machine  
-3. **Branding assets** — mark, wallpaper, and `os-release` helper  
+3. **Branding assets** — official mark, wordmark, app icon, wallpaper, and `os-release` helper  
 
 ## Quick start (web desktop)
 
@@ -39,7 +39,7 @@ sudo ./goosium-os/scripts/apply-os-branding.sh
 |-------|--------|
 | Desktop shell | GNOME-style top bar + overview |
 | Shell look | Flat Remix (light / dark) |
-| Accent | `#367bf0` Flat Remix blue + teal brand accent |
+| Accent | Goosium cobalt `#1D63ED` / blue `#2B78E4` |
 | Dock | Bottom Dash-to-Dock style |
 | Wallpaper | Geometric Flat Remix–inspired SVG |
 

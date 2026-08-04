@@ -1,7 +1,9 @@
 /* Goosium OS — Flat Remix GNOME UI */
 :root {
-  --accent: #367bf0;
-  --accent-soft: rgba(54, 123, 240, 0.18);
+  --accent: #1d63ed;
+  --accent-soft: rgba(29, 99, 237, 0.18);
+  --brand-blue: #2b78e4;
+  --brand-navy: #0b1f4a;
   --text: #5c616c;
   --text-strong: #161719;
   --panel: #ffffff;
@@ -15,7 +17,7 @@
   --radius: 14px;
   --radius-sm: 8px;
   --font: "Outfit", sans-serif;
-  --display: "Syne", "Outfit", sans-serif;
+  --display: "Libre Bodoni", "Georgia", serif;
   --wallpaper: url("../assets/wallpaper.svg");
 }
 
@@ -82,10 +84,8 @@ button {
   display: grid;
   place-content: center;
   justify-items: center;
-  gap: 1.25rem;
-  background:
-    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(54, 123, 240, 0.22), transparent 60%),
-    linear-gradient(160deg, #0a1628 0%, #102038 45%, #0d1a2e 100%);
+  gap: 1rem;
+  background: #000;
   animation: boot-in 0.6s ease both;
 }
 
@@ -94,7 +94,7 @@ button {
   width: 48vmax;
   height: 48vmax;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(45, 212, 191, 0.12), transparent 65%);
+  background: radial-gradient(circle, rgba(29, 99, 237, 0.18), transparent 65%);
   filter: blur(20px);
   animation: pulse 3.2s ease-in-out infinite;
 }
@@ -103,33 +103,46 @@ button {
   position: relative;
   text-align: center;
   z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
 }
 
 .boot-mark {
   display: block;
-  margin: 0 auto 1rem;
+  width: clamp(120px, 22vw, 168px);
+  height: auto;
+  margin: 0;
   animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
-  filter: drop-shadow(0 12px 28px rgba(54, 123, 240, 0.45));
+  filter: drop-shadow(0 12px 28px rgba(29, 99, 237, 0.4));
+}
+
+.boot-wordmark {
+  display: block;
+  width: min(420px, 78vw);
+  height: auto;
+  margin: -0.5rem 0 0;
+  animation: rise 0.9s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .boot-title {
   margin: 0;
   font-family: var(--display);
   font-size: clamp(3rem, 8vw, 5.5rem);
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  color: #f7fafc;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0b1f4a;
   line-height: 0.95;
   animation: rise 0.9s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .boot-sub {
-  margin: 0.35rem 0 0;
+  margin: 0;
   font-family: var(--display);
-  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-size: clamp(1.1rem, 2.4vw, 1.5rem);
   font-weight: 700;
-  letter-spacing: 0.35em;
-  color: #2dd4bf;
+  letter-spacing: 0.42em;
+  color: #2b78e4;
   animation: rise 0.9s 0.14s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
@@ -147,7 +160,7 @@ button {
 .boot-bar-fill {
   height: 100%;
   width: 0;
-  background: linear-gradient(90deg, #367bf0, #2dd4bf);
+  background: linear-gradient(90deg, #1d63ed, #3b82f6);
   animation: boot-load 2.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }
 
@@ -219,18 +232,25 @@ body.theme-dark .login-card {
 }
 
 .login-avatar {
-  width: 88px;
-  height: 88px;
-  border-radius: 50%;
-  box-shadow: 0 8px 24px rgba(54, 123, 240, 0.35);
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(29, 99, 237, 0.28);
+  object-fit: cover;
+  background: #fff;
 }
 
 .login-brand {
   margin: 0.9rem 0 0.15rem;
   font-family: var(--display);
-  font-size: 2rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--brand-navy);
+}
+
+body.theme-dark .login-brand {
+  color: #8eb6ff;
 }
 
 .login-user {
@@ -546,7 +566,7 @@ body.theme-dark .notif {
 }
 
 .cal-day.today {
-  background: #2dd4bf;
+  background: var(--accent);
   color: #fff;
   font-weight: 700;
 }
