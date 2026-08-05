@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Goosium">
+  <!-- Rounded app tile -->
+  <rect width="512" height="512" rx="108" fill="#ffffff"/>
+
+  <!--
+    Capital G as thick black ring.
+    Interior white negative space reads as a goose head/neck facing right.
+    Crossbar doubles as the beak; blue eye + lower accent complete the mark.
+  -->
+  <path fill="#0a0a0a" d="
+    M256 64
+    C150 64 64 150 64 256
+    C64 362 150 448 256 448
+    C325 448 386 414 422 360
+    L422 300
+    H292
+    C275 330 248 348 216 348
+    C164 348 124 308 124 256
+    C124 204 164 164 216 164
+    C248 164 275 182 292 212
+    H422
+    V152
+    C386 98 325 64 256 64
+    Z"/>
+
+  <!-- Beak / G bar with underside notch -->
+  <path fill="#0a0a0a" d="
+    M236 236
+    H430
+    V292
+    H338
+    C328 292 324 300 330 308
+    L348 340
+    H236
+    C224 340 216 332 216 320
+    V256
+    C216 244 224 236 236 236
+    Z"/>
+
+  <!-- Blue accent under the beak / along lower G opening -->
+  <path fill="#2B78E4" d="
+    M236 356
+    C292 356 340 332 372 296
+    L422 340
+    C378 396 322 428 256 428
+    C214 428 176 414 146 390
+    C172 376 202 356 236 356
+    Z"/>
+
+  <!-- Eye -->
+  <circle cx="308" cy="208" r="24" fill="#2B78E4"/>
+</svg>

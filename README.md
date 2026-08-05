@@ -4,6 +4,20 @@
 <hr>
 <br>
 
+# Goosium OS
+
+This tree now includes **[Goosium OS](./goosium-os)** — a Linux desktop experience that uses Flat Remix GNOME for UI/UX.
+
+```bash
+./goosium-os/scripts/serve-desktop.sh
+# → http://127.0.0.1:8787
+```
+
+See [`goosium-os/README.md`](./goosium-os/README.md) for the interactive desktop, branding, and install scripts.
+
+<hr>
+<br>
+
 Flat Remix GNOME theme is a pretty simple shell theme inspired on material design. It follows a modern design using "flat" colors with high contrasts and sharp borders.
 
 <br/>

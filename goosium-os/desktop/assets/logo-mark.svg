@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Goosium mark">
+  <rect width="512" height="512" fill="#000000"/>
+  <!-- Eye -->
+  <circle cx="352" cy="118" r="26" fill="#1D63ED"/>
+  <!-- Neck / chest swoop (two-tone blues) -->
+  <defs>
+    <linearGradient id="split" gradientUnits="userSpaceOnUse" x1="120" y1="360" x2="400" y2="180">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="48%" stop-color="#3B82F6"/>
+      <stop offset="52%" stop-color="#1D63ED"/>
+      <stop offset="100%" stop-color="#1D63ED"/>
+    </linearGradient>
+    <!-- Sharp curved split via dual paths -->
+  </defs>
+  <!-- Lighter body (left / bottom) -->
+  <path fill="#3B82F6" d="
+    M78 430
+    C90 300 150 210 250 168
+    C290 148 320 155 335 180
+    C300 210 250 280 210 360
+    C185 410 140 440 78 430
+    Z"/>
+  <!-- Darker body (right / top of swoop) -->
+  <path fill="#1D63ED" d="
+    M250 168
+    C290 148 320 155 335 180
+    C360 220 365 270 345 320
+    C320 375 270 415 200 445
+    C160 430 185 390 210 360
+    C250 280 300 210 250 168
+    Z"/>
+</svg>
